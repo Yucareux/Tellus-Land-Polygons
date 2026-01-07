@@ -1,0 +1,13 @@
+{
+  "name": "tellus-landmask",
+  "format": "pmtiles",
+  "projection": "EPSG:3857",
+  "tile_size": 256,
+  "min_zoom": 6,
+  "max_zoom": 10,
+  "source": "https://osmdata.openstreetmap.de/data/land-polygons.html",
+  "dataset": "land-polygons-split-4326",
+  "attribution": "Data © OpenStreetMap contributors (ODbL 1.0)",
+  "created_at": "",
+  "sha256": ""
+}
